@@ -19,8 +19,15 @@
 * Plan voor de aankomende weken de reviews en noteer de planning in jullie project board.
 * Doe dagelijks een standup, bespreek met je team welke werkzaamheden er zijn en wie wat heeft gedaan.
 * Gebruik het project board om grip te houden op de planning, sleep taken naar done als ze klaar zijn, schrijf nieuwe taken als dat nodig is.
+<img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/15360c96-e2ab-4fe0-9c83-ddccd919e39c" height=450 width=550>
 
 # Ontwerpen
+### UML diagram
+<img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/d1060d3b-2727-43d2-80b4-5f5cacd7f4ea" height=450 width=550>
+
+### Inlog pagina schetsen
+<img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/6baf27ec-c8c5-4b19-a682-3bd58adc6e65" height=450 width=550>
+
 # Bouwen
 
 # Testen
