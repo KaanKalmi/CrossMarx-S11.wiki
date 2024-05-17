@@ -1,11 +1,11 @@
-## Definitions of done
+# Definitions of done
 
 - [ ] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
 - [ ] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
 - [ ] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
 - [ ] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
 ***
-## Ontwerpen
+# Analyseren
 ### Sprintplanning
 * Lees de instructies van deze leertaak met je team zorgvuldig door
 * Bekijk de verschillende fases van de DLC en wat je per fase gaat doen
@@ -19,8 +19,10 @@
 * Plan voor de aankomende weken de reviews en noteer de planning in jullie project board.
 * Doe dagelijks een standup, bespreek met je team welke werkzaamheden er zijn en wie wat heeft gedaan.
 * Gebruik het project board om grip te houden op de planning, sleep taken naar done als ze klaar zijn, schrijf nieuwe taken als dat nodig is.
-## Bouwen
 
-## Testen
+# Ontwerpen
+# Bouwen
 
-## Integreren
+# Testen
+
+# Integreren
