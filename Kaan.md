@@ -30,7 +30,14 @@ De workflow die we aanhouden is de feature branch workflow:
 ### Inlog pagina schetsen
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/6baf27ec-c8c5-4b19-a682-3bd58adc6e65" height=450 width=550>
 
+### Ontworpen animatie
+https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9713-48b8af6aab01
+
+Ik heb een animatie ontworpen waarbij je op hover een leuk animatie krijgt waarbij een 'leeg' vakje gevuld word met 'water'
 # Bouwen
+https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9713-48b8af6aab01
+
+Ik heb dit gebouwd dmv de background color transparant te maken, een background image erop gooien en dan dat verplaatsen naar onder en met keyframes omhoog brengen!
 
 # Testen
 
