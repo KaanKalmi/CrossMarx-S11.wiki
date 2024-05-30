@@ -23,6 +23,10 @@ De workflow die we aanhouden is de feature branch workflow:
 
 ### [Issues](https://github.com/KaanKalmi/CrossMarx-S11/issues)
 ### [Projectboard](https://github.com/users/KaanKalmi/projects/8)
+
+### Regels
+<img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/727b4a71-d2f8-4cf0-803d-3f339e0cbbd1" height=550 width=450>
+
 # Ontwerpen
 ### UML diagram
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/d1060d3b-2727-43d2-80b4-5f5cacd7f4ea" height=450 width=550>
