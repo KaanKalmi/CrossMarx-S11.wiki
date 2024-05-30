@@ -121,5 +121,10 @@ De animatie, geactiveerd door over een element met de klasse `btn` te hoveren, l
 
 
 # Testen
+Performance test:
+Geslaagd (100% op desktop en 83% op telefoon)
 
 # Integreren
+### [Pull requests](https://github.com/KaanKalmi/CrossMarx-S11/pulls?q=is%3Apr)
+
+De site staat live met gebruik van render
