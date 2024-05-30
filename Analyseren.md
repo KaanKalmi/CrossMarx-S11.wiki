@@ -5,14 +5,13 @@ De workflow die we aanhouden is de feature branch workflow:
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/15360c96-e2ab-4fe0-9c83-ddccd919e39c" height=450 width=550>
 
 ### Code conventies en principes
-- CSS nestin zonder de & syntax
+- CSS nesting zonder de '&' syntax
 - MoSCoW methode
-- semantisch HTML
-- classnames met - erin
-- Afgesproken partials
-- pull requests moet min. 2 approvals
-- mobile first werken
-- PE werken
+- pull requests
+- Feature branches
+- merge conflicts oplossen via vscode en web editor
+- daily standups
+- pleasureable UI laag
 
 ### [Issues](https://github.com/KaanKalmi/CrossMarx-S11/issues)
 ### [Projectboard](https://github.com/users/KaanKalmi/projects/8)
