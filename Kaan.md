@@ -42,9 +42,22 @@ https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9
 Ik heb een animatie ontworpen waarbij je op hover een leuk animatie krijgt waarbij een 'leeg' vakje gevuld word met 'water'
 # Bouwen
 https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9713-48b8af6aab01
+```css
+    .btn{
+        cursor: pointer;
+        background: #c7c7c7;
+        background-image: url('./wave.svg');
+        background-repeat: repeat-x;
+        background-position: 0 -250%;
+        transition: .3s ease-out;
+    }
+    .btn:hover{
+        background-position: center;   
+        color: var(--text-color);
+    }
+```
 
-Ik heb dit gebouwd dmv de background color transparant te maken, een background image erop gooien en dan dat verplaatsen naar onder en met keyframes omhoog brengen!
-
+Dit is de CSS Hier heb ik gewoon op een hover state de background image omhoog gezet waardoor je een soort effect krijgt dat het vakje gevuld word met water
 # Testen
 
 # Integreren
