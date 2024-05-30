@@ -5,13 +5,53 @@ De workflow die we aanhouden is de feature branch workflow:
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/15360c96-e2ab-4fe0-9c83-ddccd919e39c" height=450 width=550>
 
 ### Code conventies en principes
-- CSS nesting zonder de '&' syntax
-- MoSCoW methode
-- pull requests
-- Feature branches
-- merge conflicts oplossen via vscode en web editor
-- daily standups
-- pleasureable UI laag
+Hier is een uitleg van de gevraagde concepten aan de hand van de links die je hebt gedeeld:
+
+### CSS Nesting zonder de '&' Syntax
+CSS nesting is een manier om de structuur van HTML-elementen weer te geven in de CSS-code door geneste selectors te gebruiken. Zonder de '&'-syntax, kun je simpelweg de selectors achter elkaar plaatsen binnen een selectorblok. Hier is een voorbeeld uit je CSS-code:
+
+```css
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+     li {
+        list-style: none;
+        margin: 10px 0;
+
+        a {
+           text-decoration: none;
+           color: #000;
+        }
+     }
+}
+```
+In dit voorbeeld zijn de stijlen voor `.menu`, `li`, en `a` genest zonder de '&'-syntax.
+
+### MoSCoW Methode
+De MoSCoW-methode is een techniek voor het prioriteren van eisen in softwareontwikkeling en projectmanagement. Het staat voor:
+- **Must Have**: Essentiële eisen die absoluut moeten worden voldaan.
+- **Should Have**: Belangrijke eisen, maar niet cruciaal.
+- **Could Have**: Gewenste, maar niet noodzakelijke eisen.
+- **Won't Have (this time)**: Minder belangrijke eisen die in de toekomst kunnen worden overwogen.
+
+### Pull Requests
+Pull requests zijn een manier om veranderingen die je in een feature branch hebt aangebracht samen te voegen met de main branch. Het is een proces waarbij je om feedback vraagt en je wijzigingen worden beoordeeld voordat ze worden opgenomen.
+
+### Feature Branches
+Een feature branch is een aparte tak in je versiebeheersysteem (zoals Git) waar je werkt aan nieuwe functionaliteiten. Dit voorkomt dat onvoltooide of gebrekkige code de main branch beïnvloedt.
+
+### Merge Conflicts Oplossen via VSCode en Web Editor
+Wanneer twee of meer ontwikkelaars tegelijkertijd aan dezelfde bestanden werken, kunnen merge conflicts ontstaan. In VSCode kun je conflicts oplossen door gebruik te maken van de ingebouwde merge tools die conflicterende wijzigingen naast elkaar tonen. In de web editor van GitHub kun je conflicts oplossen door de conflicterende lijnen in een pull request handmatig te bewerken en op te lossen.
+
+### Daily Standups
+Daily standups zijn korte dagelijkse meetings, meestal rond 15 minuten, waarin teamleden elkaar op de hoogte brengen van hun voortgang, obstakels bespreken en hun plannen voor de dag delen. Dit bevordert communicatie en samenwerking binnen het team.
+
+### Pleasureable UI Laag
+Een aangename UI-laag is een gebruikersinterface die intuïtief, esthetisch aantrekkelijk en gebruiksvriendelijk is. Het omvat het ontwerpen van interactieve elementen die gebruikers gemakkelijk kunnen begrijpen en gebruiken, met een focus op een positieve gebruikerservaring.
+
+Deze principes zijn belangrijk voor effectieve softwareontwikkeling en samenwerking binnen teams.
 
 ### [Issues](https://github.com/KaanKalmi/CrossMarx-S11/issues)
 ### [Projectboard](https://github.com/users/KaanKalmi/projects/8)
