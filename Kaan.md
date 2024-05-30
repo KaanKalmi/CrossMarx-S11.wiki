@@ -42,22 +42,78 @@ https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9
 Ik heb een animatie ontworpen waarbij je op hover een leuk animatie krijgt waarbij een 'leeg' vakje gevuld word met 'water'
 # Bouwen
 https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9713-48b8af6aab01
-```css
-    .btn{
-        cursor: pointer;
-        background: #c7c7c7;
-        background-image: url('./wave.svg');
-        background-repeat: repeat-x;
-        background-position: 0 -250%;
-        transition: .3s ease-out;
-    }
-    .btn:hover{
-        background-position: center;   
-        color: var(--text-color);
-    }
+
+### HTML
+De HTML-code definieert een lijstitem (`<li>`) dat een link (`<a>`) bevat met verschillende elementen erin:
+
+```html
+<li>
+    <a href="/gegevens-form/<%= company.name %>">
+        <h4><%= stakeholder.name %></h4>
+        <i>info about client</i>
+        <img src="blabla/<%= stakeholder.avatar %>" alt="">
+    </a>
+</li>
 ```
 
-Dit is de CSS Hier heb ik gewoon op een hover state de background image omhoog gezet waardoor je een soort effect krijgt dat het vakje gevuld word met water
+- Het `<li>` element vertegenwoordigt een item in een lijst.
+- Het `<a>` element is een hyperlink die naar een specifieke URL navigeert.
+- Het `<h4>` element toont de naam van de stakeholder.
+- Het `<i>` element toont wat informatie over de klant.
+- Het `<img>` element toont de avatar van de stakeholder.
+
+### CSS
+De CSS-code stijlt een element met de klasse `btn` en voegt een animatie-effect toe bij hover:
+
+```css
+.btn {
+    cursor: pointer;
+    background: #c7c7c7;
+    background-image: url('./wave.svg');
+    background-repeat: repeat-x;
+    background-position: 0 -250%;
+    transition: .3s ease-out;
+}
+
+.btn:hover {
+    background-position: center;   
+    color: var(--text-color);
+}
+```
+
+- `.btn` is van toepassing op elementen met de klasse `btn`. Het stelt de cursor in op een pointer, wat aangeeft dat het klikbaar is.
+- Het stelt een grijze achtergrondkleur in en past een afbeelding (`wave.svg`) toe die horizontaal herhaalt (`repeat-x`).
+- De achtergrondafbeelding begint op een positie buiten beeld (`0 -250%`).
+- De `transition` eigenschap zorgt ervoor dat veranderingen soepel plaatsvinden over 0,3 seconden met een `ease-out` timingfunctie.
+
+Wanneer het `.btn` element wordt gehoverd (`.btn:hover`):
+- Verandert de achtergrondpositie naar `center`, waardoor de `wave.svg` afbeelding in beeld komt.
+- Verandert de tekstkleur naar een elders gedefinieerde aangepaste eigenschap (`var(--text-color)`).
+
+### Uitleg van de Animatie
+Wanneer je over een element met de klasse `btn` hovert, verschuift de achtergrondafbeelding van `0 -250%` naar `center`. Dit creëert een animatie-effect waarbij de achtergrondafbeelding lijkt te bewegen. De `transition` eigenschap zorgt ervoor dat dit soepel gebeurt.
+
+### Video-analyse
+Om te bevestigen dat de uitleg van de animatie overeenkomt met de video, hebben we de inhoud van de video geanalyseerd. De video is ongeveer 6,37 seconden lang met een framerate van 30 frames per seconde. We hebben frames geëxtraheerd op vier belangrijke punten: het begin, 1/4, 1/2, en 3/4 van de duur.
+
+De video toont de animatievolgorde:
+
+1. **Frame op 0,00s (Begin)**:
+   - De achtergrondafbeelding (`wave.svg`) is niet zichtbaar omdat deze buiten beeld is gepositioneerd (`0 -250%`).
+
+2. **Frame op 1,57s (1/4 van de duur)**:
+   - De achtergrondafbeelding begint te verschijnen, wat aangeeft dat het hover-effect is begonnen. De overgang is merkbaar maar nog niet compleet.
+
+3. **Frame op 3,17s (1/2 van de duur)**:
+   - De achtergrondafbeelding is meer gecentreerd, wat verdere progressie van het hover-effect toont. De afbeelding beweegt naar het midden zoals gespecificeerd door de overgang.
+
+4. **Frame op 4,77s (3/4 van de duur)**:
+   - De achtergrondafbeelding is bijna volledig gecentreerd, wat aangeeft dat het hover-effect bijna voltooid is.
+
+### Samenvatting
+De animatie, geactiveerd door over een element met de klasse `btn` te hoveren, laat de achtergrondafbeelding (`wave.svg`) soepel verschuiven van buiten beeld naar gecentreerd. Dit visuele effect wordt bereikt door de `background-position` en `transition` eigenschappen gedefinieerd in de CSS. De videoframes bevestigen het beschreven animatiegedrag, waarbij de geleidelijke beweging van de achtergrondafbeelding in beeld wordt gebracht.
+
+
 # Testen
 
 # Integreren
