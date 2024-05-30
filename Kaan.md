@@ -1,9 +1,9 @@
 # Definitions of done
 
-- [ ] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
-- [ ] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
-- [ ] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
-- [ ] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
+- [x] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
+- [x] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
+- [x] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
+- [x] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
 ***
 # Analyseren
 ### De workflow
@@ -41,6 +41,12 @@ https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9
 
 Ik heb een animatie ontworpen waarbij je op hover een leuk animatie krijgt waarbij een 'leeg' vakje gevuld word met 'water'
 # Bouwen
+Hier kan je de commits bekijken:
+* [Main](https://github.com/KaanKalmi/CrossMarx-S11/commits/main/)
+* [Login](https://github.com/KaanKalmi/CrossMarx-S11/commits/login-kaan/)
+* [Serverside](https://github.com/KaanKalmi/CrossMarx-S11/commits/serverside/)
+* [Dashboard](https://github.com/KaanKalmi/CrossMarx-S11/commits/dashboard-kaan/)
+
 https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/b7760386-3175-4060-9713-48b8af6aab01
 
 ### HTML
