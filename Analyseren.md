@@ -1,10 +1,10 @@
 # Analyseren
-### De workflow
+## De workflow
 De workflow die we aanhouden is de feature branch workflow:
 
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/15360c96-e2ab-4fe0-9c83-ddccd919e39c" height=450 width=550>
 
-### Code conventies en principes
+## Code conventies en principes
 Hier is een uitleg van de gevraagde concepten aan de hand van de links die je hebt gedeeld:
 
 ### CSS Nesting zonder de '&' Syntax
@@ -53,13 +53,13 @@ Een aangename UI-laag is een gebruikersinterface die intuïtief, esthetisch aant
 
 Deze principes zijn belangrijk voor effectieve softwareontwikkeling en samenwerking binnen teams.
 
-### [Issues](https://github.com/KaanKalmi/CrossMarx-S11/issues)
-### [Projectboard](https://github.com/users/KaanKalmi/projects/8)
+## [Issues](https://github.com/KaanKalmi/CrossMarx-S11/issues)
+## [Projectboard](https://github.com/users/KaanKalmi/projects/8)
 
-### Regels
+## Regels
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/727b4a71-d2f8-4cf0-803d-3f339e0cbbd1" height=550 width=450>
 
-### UML diagram
+## UML diagram
 <img src="https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/d1060d3b-2727-43d2-80b4-5f5cacd7f4ea" height=450 width=550>
 
 De diagram toont de stroom van de site, beginnend bij de loginpagina en eindigend bij het bijwerken van SDG-scores. Hier is een gedetailleerde uitleg van de stroom in het Nederlands:
