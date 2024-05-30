@@ -123,7 +123,170 @@ De video toont de animatievolgorde:
 ### Samenvatting
 De animatie, geactiveerd door over een element met de klasse `btn` te hoveren, laat de achtergrondafbeelding (`wave.svg`) soepel verschuiven van buiten beeld naar gecentreerd. Dit visuele effect wordt bereikt door de `background-position` en `transition` eigenschappen gedefinieerd in de CSS. De videoframes bevestigen het beschreven animatiegedrag, waarbij de geleidelijke beweging van de achtergrondafbeelding in beeld wordt gebracht.
 
+## De server
+Hier is een uitleg van de dynamische routes in de server.js in het Nederlands:
 
+### Inleiding
+
+De `server.js` file maakt gebruik van Express om een webserver op te zetten die meerdere routes ondersteunt. Deze routes zijn dynamisch omdat ze variabele onderdelen bevatten die gebaseerd zijn op de URL-parameters. Hier is een gedetailleerde uitleg van elke dynamische route in het bestand.
+
+### Basisconfiguratie
+
+Voordat we naar de routes gaan, is het belangrijk om te begrijpen dat de server enkele basiselementen instelt:
+
+- De view engine is ingesteld op EJS (Embedded JavaScript), wat betekent dat de server EJS-bestanden zal gebruiken om HTML-pagina's te renderen.
+- De map voor de views is ingesteld op `./views`.
+- Statische bestanden worden bediend vanuit de map `public`.
+- De server luistert op poort 8009 of een poort gespecificeerd in de omgevingsvariabelen.
+
+#### 1. Hoofdpagina (Root Route)
+
+```javascript
+app.get('/', function (request, response) {
+    response.render('index', {
+        company: companiesData.data,
+        sdgs: sdgData.data,
+        stakeholder: stakeholdersData.data,
+        score: scoresData.data,
+    });
+});
+```
+
+- **Route:** `/`
+- **Beschrijving:** Deze route rendert de hoofdpagina (`index.ejs`). Het stuurt gegevens van bedrijven, SDG's, stakeholders en scores naar de view.
+
+#### 2. Dashboard voor een Specifiek Bedrijf
+
+```javascript
+app.get('/dashboard/:company_id', function (request, response) {
+    var companyId = request.params.company_id;
+    var company = companiesData.data.find(company => company.id == companyId);
+    if (!company) {
+        response.status(404).send('Company not found');
+        return;
+    }
+    response.render('dashboard', {
+        company: company,
+        stakeholder: stakeholdersData.data,
+        sdgs: sdgData.data,
+        score: scoresData.data,
+    });
+    console.log(companyId);
+});
+```
+
+- **Route:** `/dashboard/:company_id`
+- **Beschrijving:** Deze route rendert het dashboard voor een specifiek bedrijf. Het gebruikt de `company_id` parameter uit de URL om het betreffende bedrijf te vinden. Als het bedrijf niet wordt gevonden, stuurt het een 404-fout terug. Anders rendert het de `dashboard.ejs` view met de gegevens van het geselecteerde bedrijf, stakeholders, SDG's en scores.
+
+#### 3. Gegevensformulier voor een Specifiek Stakeholder Type
+
+```javascript
+app.get('/gegevens-form/:stakeholder_type', function (request, response) {
+    var stakeholderType = request.params.stakeholder_type;
+    response.render('gegevens-form', {
+        stakeholder: stakeholdersData.data,
+        company: companiesData.data,
+    });
+});
+```
+
+- **Route:** `/gegevens-form/:stakeholder_type`
+- **Beschrijving:** Deze route rendert het gegevensformulier voor een specifiek type stakeholder. De `stakeholder_type` parameter uit de URL wordt gebruikt, hoewel deze niet direct in de view wordt gebruikt in de gegeven code. De `gegevens-form.ejs` view wordt gerenderd met gegevens van alle stakeholders en bedrijven.
+
+#### 4. SDG-pagina
+
+```javascript
+app.get('/sdg', function (request, response) {
+    response.render('sdg', {
+        sdgs: sdgData.data,
+        stakeholder: stakeholdersData.data,
+        score: scoresData.data,
+        company: companiesData.data,
+    });
+});
+```
+
+- **Route:** `/sdg`
+- **Beschrijving:** Deze route rendert de SDG-pagina (`sdg.ejs`). Het stuurt gegevens van alle SDG's, stakeholders, scores en bedrijven naar de view.
+
+#### 5. Scoreformulier (POST)
+
+```javascript
+app.post('/score-form', function (request, response) {
+    const selectedSdgs = request.body['sdg-selection'];
+    if (!selectedSdgs) {
+        return response.redirect('/sdg');
+    }
+    const selectedSdgsArray = Array.isArray(selectedSdgs) ? selectedSdgs : [selectedSdgs];
+    const selectedSdgObjects = selectedSdgsArray.map(sdgId => sdgData.data.find(sdg => sdg.id == sdgId));
+    response.render('score-form', {
+        selectedSdgs: selectedSdgObjects,
+        sdgs: sdgData.data,
+        stakeholder: stakeholdersData.data,
+        score: scoresData.data,
+        company: companiesData.data,
+    });
+});
+```
+
+- **Route:** `/score-form` (POST)
+- **Beschrijving:** Deze route verwerkt het indienen van het scoreformulier. Het haalt de geselecteerde SDG's op uit het aanvraaglichaam, zoekt de bijbehorende SDG-objecten en rendert vervolgens de `score-form.ejs` view met de geselecteerde SDG's en andere benodigde gegevens.
+
+#### 6. Gegevensformulier (POST)
+
+```javascript
+app.post('/gegevens-form/:stakeholder_type', function (request, response) {
+    // Verwerking van gegevens voor het formulier, momenteel niet geïmplementeerd
+});
+```
+
+- **Route:** `/gegevens-form/:stakeholder_type` (POST)
+- **Beschrijving:** Deze route is bedoeld voor het verwerken van het indienen van het gegevensformulier voor een specifiek type stakeholder. De implementatie ontbreekt momenteel.
+
+#### 7. SDG (POST)
+
+```javascript
+app.post('/sdg', function (request, response) {
+    // Verwerking van gegevens voor SDG, momenteel niet geïmplementeerd
+});
+```
+
+- **Route:** `/sdg` (POST)
+- **Beschrijving:** Deze route is bedoeld voor het verwerken van het indienen van de SDG-pagina. De implementatie ontbreekt momenteel.
+
+#### 8. Scoreformulier Bijwerken (PUT)
+
+```javascript
+app.put('/score-form/:sdg_id', function (request, response) {
+    // Bijwerken van een scoreformulier, momenteel niet geïmplementeerd
+});
+```
+
+- **Route:** `/score-form/:sdg_id` (PUT)
+- **Beschrijving:** Deze route is bedoeld voor het bijwerken van een scoreformulier voor een specifieke SDG. De implementatie ontbreekt momenteel.
+
+#### 9. Afrondingsformulier (POST)
+
+```javascript
+app.post('/done-form', function (req, res) {
+    const selectSdgs = req.body;
+    const selectedSdgObjects = Object.keys(selectSdgs).map(key => {
+        const sdgNumber = key.replace('selectSdg_', '');
+        return sdgData.data.find(sdg => sdg.number == parseInt(sdgNumber));
+    }).filter(sdg => sdg);
+    res.render('done-form', {
+        selectSdgs: selectSdgs,
+        selectedSdgs: selectedSdgObjects
+    });
+});
+```
+
+- **Route:** `/done-form` (POST)
+- **Beschrijving:** Deze route verwerkt het indienen van het afrondingsformulier. Het haalt de geselecteerde SDG's op uit het aanvraaglichaam, vindt de bijbehorende SDG-objecten en rendert vervolgens de `done-form.ejs` view met de geselecteerde SDG's.
+
+### Samenvatting
+
+De server.js file definieert verschillende dynamische routes die interactie hebben met gegevens van bedrijven, SDG's, stakeholders en scores. Elke route rendert specifieke views en maakt gebruik van URL-parameters om dynamisch de juiste gegevens op te halen en weer te geven.
 # Testen
 Performance test:
 ### Desktop
