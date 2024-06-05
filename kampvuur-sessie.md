@@ -13,7 +13,7 @@ Het was de eerste project groep dat ik heb mogen 'leiden' waarin ook iedereen pe
 
 ## Wat kon beter:
 ### Ruben:
-We konden eerder beginnen, we hebben in week 1 de hele week alleen gewerkt aa nde inlog pagina en in week 2 ginen we voornamelijk ideeen bedacht en hierdoor hebben we al het codeer werk in 1 week gepropt.
+We konden eerder beginnen, we hebben in week 1 de hele week alleen gewerkt aan de inlog pagina en in week 2 gingen we voornamelijk ideeen bedennken en hierdoor hebben we al het codeer werk in 1 week gepropt. De volgende keer moet de planning echt beter en nauwkeuriger. 
 
 ### Ilona:
 vaker met rust gelaten worden.
