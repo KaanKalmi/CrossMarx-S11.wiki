@@ -1,4 +1,7 @@
 # Analyseren
+## Team canvas
+![image](https://github.com/KaanKalmi/CrossMarx-S11/assets/144000125/732443e5-5cb0-41f7-b6af-bcaa14895378)
+
 ## De workflow
 De workflow die we aanhouden is de feature branch workflow:
 
